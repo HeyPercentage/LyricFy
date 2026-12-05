@@ -50,5 +50,5 @@ more accurate) and the browser keeps it for next time. With no lyrics pasted, th
 
 ## Passphrase
 
-The default is `bassdrop`. To change it, open the site with `#makehash` on the end of the address,
+Open the site with `#makehash` on the end of the address,
 type a new passphrase, and paste the code it shows over the one next to `PASS_HASH` in `js/gate.js`.
